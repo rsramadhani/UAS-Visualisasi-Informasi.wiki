@@ -53,7 +53,7 @@ Hal pertama yang bisa dilakkan adalah clone dari resource yang memiliki sumber d
 
 https://github.com/whoisarvian/maplinker.github.io.git
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/clone.png
+"https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/clone.png"
 
 Kemudian jalan kan server Apache dan MySQL pada XAMPP
 
