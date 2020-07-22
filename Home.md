@@ -53,38 +53,38 @@ Hal pertama yang bisa dilakkan adalah clone dari resource yang memiliki sumber d
 
 https://github.com/whoisarvian/maplinker.github.io.git
 
-"https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/clone.png"
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/clone.png">
 
 Kemudian jalan kan server Apache dan MySQL pada XAMPP
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/server.png
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/server.png">
 
 Edit data di file data.json.Namun sebelum itu git pull terlebih dahulu untuk refresh data apakah ada update data atau tidak
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/pull.png
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/pull.png">
 
 Kemudian edit file data.json yang terletak di C:\xampp\htdocs\maplink.github.io\assets\ID sesuai provinsi yang diinginkan
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/edit.png
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/edit.png">
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/edit2.png
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/edit2.png">
 
 Setelah di edit, simpan hasilnya. Buka melalui http://localhost/maplinker.github.io/ untuk melihat hasil data yang telah diedit
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/hasil.png
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/hasil.png">
 
 Jika berhasil, akan muncul data yang sudah dimasukkan 
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/1.png
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/2.png
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/3.png
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/1.png">
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/2.png">
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/3.png">
 
 setelah selesai, git pull terlebih dahulu sebelj push ke master di github
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/refresh.png
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/refresh.png">
 
 Update hasilnya dengan mengetikkan perintah di jendela git bash dengan git add . , kemudian git commit -m "judul update" lalu git push origin master
 
 Buka situs https://whoisarvian.github.io/maplinker.github.io/ untuk melihat hasilnya
 
-https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/web.png
+<img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/web.png">
