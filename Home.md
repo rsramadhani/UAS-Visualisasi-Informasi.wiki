@@ -55,23 +55,27 @@ https://github.com/whoisarvian/maplinker.github.io.git
 
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/clone.png">
 
+
 Kemudian jalan kan server Apache dan MySQL pada XAMPP
 
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/server.png">
+
 
 Edit data di file data.json.Namun sebelum itu git pull terlebih dahulu untuk refresh data apakah ada update data atau tidak
 
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/pull.png">
 
+
 Kemudian edit file data.json yang terletak di C:\xampp\htdocs\maplink.github.io\assets\ID sesuai provinsi yang diinginkan
 
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/edit.png">
-
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/edit2.png">
+
 
 Setelah di edit, simpan hasilnya. Buka melalui http://localhost/maplinker.github.io/ untuk melihat hasil data yang telah diedit
 
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/hasil.png">
+
 
 Jika berhasil, akan muncul data yang sudah dimasukkan 
 
@@ -79,9 +83,11 @@ Jika berhasil, akan muncul data yang sudah dimasukkan
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/2.png">
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/3.png">
 
+
 setelah selesai, git pull terlebih dahulu sebelj push ke master di github
 
 <img src="https://github.com/rsramadhani/UAS-Visualisasi-Informasi/blob/master/img/refresh.png">
+
 
 Update hasilnya dengan mengetikkan perintah di jendela git bash dengan git add . , kemudian git commit -m "judul update" lalu git push origin master
 
